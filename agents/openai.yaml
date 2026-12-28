@@ -1,0 +1,6 @@
+interface:
+  display_name: "叶十七 GitHub Fork 品牌化"
+  short_description: "fork 别人的仓库或 skill，改造成 ye17- 品牌并推到自己 GitHub，保持上游同步"
+  default_prompt: "Use $ye17-fork-repo to fork 这个仓库，先做 GitHub 环境检测与修复，给出命名建议让我确认，再改造成 ye17- 品牌并推送到我的 GitHub。"
+policy:
+  allow_implicit_invocation: true
